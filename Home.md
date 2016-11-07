@@ -26,3 +26,11 @@ mrapps_symcron:
     prefix:   /
 ```
 
+app/AppKernel.php
+
+```php
+  $bundles = [
+            new \Mrapps\SymCronBundle\MrappsSymCronBundle(),
+        ];
+```
+
